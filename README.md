@@ -1,4 +1,4 @@
-# 🎓 College Management System
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fec4355d-efd6-4764-bd7d-c047d564db16" /># 🎓 College Management System
 
 A desktop application for managing the daily work of a college, built with **Java Swing** and **MySQL (JDBC)**.
 
@@ -35,11 +35,8 @@ A desktop application for managing the daily work of a college, built with **Jav
 
 ### Default login
 
-| Username | Password |
-|---|---|
-| `admin` | `admin123` |
+Login details are configured locally and are not published here.
 
-> Change the password from **Settings > My Account** after the first login.
 
 ## 🗄️ Database
 
